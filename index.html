@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' https://api.fontshare.com; font-src https://cdn.fontshare.com; img-src 'self' data: blob:; connect-src 'none'; object-src 'none'; form-action 'none'; base-uri 'none'">
+<title>ClinBrief V5 | Patient intake</title>
+<link rel="preconnect" href="https://cdn.fontshare.com" crossorigin>
+<link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=supreme@1&amp;display=swap">
+<script src="theme.js?v=5.3"></script>
+<link rel="stylesheet" href="styles.css?v=5.3">
+<link rel="icon" href="mark.svg" type="image/svg+xml">
+<script src="data.js?v=5.3" defer></script>
+<script src="app.js?v=5.3" defer></script>
+</head>
+<body>
+<a class="skip" href="#pageTitle">Skip to main content</a>
+<header>
+  <div class="head shell">
+    <button data-act="view:0" id="goBack" hidden>Back</button>
+    <div class="brand" id="brand"><img width="44" height="44" src="mark.svg" alt="">ClinBrief</div>
+    <nav id="tabs" class="switch" aria-label="View"></nav>
+    <div class="tools">
+      <button data-act="signin" id="signIn" class="staff">Staff sign in</button>
+      <button data-act="display" aria-haspopup="dialog"><span class="aa" aria-hidden="true">Aa</span> Text size<span class="wide"> &amp; display</span></button>
+      <button data-act="help" aria-haspopup="dialog">Help</button>
+      <button data-act="signout" id="signOut" class="staff" hidden>Sign out</button>
+      <button data-act="exitPreview" id="exitPreview" class="staff" hidden>Exit demo</button>
+    </div>
+    <button id="themeSwitch" type="button" role="switch" aria-label="Dark mode" aria-checked="false" title="Switch to dark mode">
+      <span data-icon="sun" aria-hidden="true"></span>
+      <span data-icon="moon" aria-hidden="true"></span>
+    </button>
+  </div>
+</header>
+<div class="shell">
+  <div class="demo" role="region" aria-label="Demo notice">
+    <div class="demo-text"><span class="badge">Demo only</span> <span class="wide-notice">Use fictional details and files. Refreshing clears this form.</span><span class="short-notice">Fictional details and files only. Refresh clears answers.</span></div>
+    <div class="row" id="demoActions">
+      <button data-act="sample">Load sample case</button>
+      <button data-act="reset">Start over</button>
+    </div>
+  </div>
+  <main id="main"></main>
+  <footer class="sitefoot"><span>ClinBrief V5, Infectious Disease Clinic</span> <span class="demo-text">Nothing is sent to a clinic.</span></footer>
+</div>
+<dialog id="modal" aria-labelledby="dialogTitle"></dialog>
+<div class="sr" id="announce" role="status" aria-atomic="true"></div>
+</body>
+</html>
