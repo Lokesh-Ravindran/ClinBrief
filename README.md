@@ -1,26 +1,43 @@
 # ClinBrief V5
 
-[**Try the patient intake demo**](https://claude.ai/artifact/2EJvb23YEfGHomz5iS9a9M)
+ClinBrief is a patient intake prototype for infectious disease practices. Patients can describe the reason for their visit, organize their health history and correct their answers before an appointment.
 
-ClinBrief is a patient intake prototype for an infectious disease practice. It helps patients explain why they’re visiting, organize their health history and check their answers before an appointment. Larger text, higher contrast and shorter screens are designed with older adults in mind.
+This repository documents the V5 prototype. The application runs separately, and its source code is not included here.
 
-> **Demo only.** Use the fictional sample case or made-up information. Keep real patient details, insurance numbers, passwords and medical files out of the demo and GitHub issues. This demo does not check you in or send anything to a clinic.
+## Patient intake
 
-## Quick walkthrough
+The visit checklist covers eight steps.
 
-1. Open the demo and select **Load sample case** to see a completed questionnaire.
-2. On **Review your answers**, select **Edit** beside a section to see how a patient can make a correction.
-3. Open **Text size & display**. Try **Extra large** text, **Higher contrast** or **One topic at a time**, then select **Apply settings**.
-4. Refresh the page to clear the sample and start a blank form.
+1. Reason for the visit
+2. Personal details
+3. Insurance
+4. Health history
+5. Care team and referrals
+6. Documents
+7. Daily life
+8. Review and corrections
 
-## What’s in V5
+## Accessibility
 
-The eight steps cover the visit, personal details, insurance, health history, care team, documents, daily life and final review. You can try the patient flow without a staff login. **Practice view** opens a separate staff sign-in screen.
+Older adults and anyone who prefers shorter forms can adjust the questionnaire under **Text size & display**.
 
-## Give feedback
+- **Large** and **Extra large** increase the text size.
+- **Higher contrast** darkens the text and strengthens outlines.
+- **One topic at a time** breaks longer sections into shorter screens.
 
-Which step was hard to read or took too much typing? [Open an issue](https://github.com/Lokesh-Ravindran/ClinBrief/issues) with the step name, the type of device you used and what would make the task easier. Issues are public. Use fictional examples only.
+## Sample walkthrough
 
-## About this repository
+If you have access to the prototype, use only fictional information and files. The demo does not check anyone in or send answers to a clinic.
 
-This repository links to the interactive V5 prototype hosted on Claude. The application source code is not included.
+1. Select **Load sample case** to open a completed questionnaire.
+2. On **Review your answers**, select **Edit** beside a section to correct an answer.
+3. Choose your preferred display options and select **Apply settings**.
+4. Refresh the page to clear the form.
+
+The patient questionnaire opens without a staff login. **Practice view** opens a separate sign-in screen for staff.
+
+## Feedback
+
+[Open an issue](https://github.com/Lokesh-Ravindran/ClinBrief/issues) if a question is hard to read, confusing or requires too much typing. Include the step name, the device you used and what would make the task easier.
+
+**Issues are public.** Keep patient information, insurance numbers, passwords and medical files out of all reports.
