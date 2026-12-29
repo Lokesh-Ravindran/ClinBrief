@@ -1,5 +1,7 @@
 # ClinBrief
 
+https://github.com/Lokesh-Ravindran/ClinBrief.git
+
 A demo patient intake form for an infectious disease clinic. **Use fictional details only.** Answers stay in the browser tab, nothing is sent to a clinic, and refreshing clears the form.
 
 ## What it does
