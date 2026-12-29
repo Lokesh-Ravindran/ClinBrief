@@ -1,5 +1,7 @@
 # ClinBrief
+
 <img width="200" height="200" alt="ClinBrief" src="https://github.com/user-attachments/assets/bbdfe518-1b56-4656-9e19-ed32daacb12a" />
+
 
 [https://github.com/Lokesh-Ravindran/ClinBrief.git](https://lokesh-ravindran.github.io/ClinBrief/)
 
