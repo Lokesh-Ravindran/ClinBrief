@@ -2,7 +2,9 @@
 
 ClinBrief is a patient intake prototype for infectious disease practices. Patients can describe the reason for their visit, organize their health history and correct their answers before an appointment.
 
-This repository documents the V5 prototype. The application runs separately, and its source code is not included here.
+This repository links to the interactive V5 prototype hosted on Claude. The application source code is not included.
+
+[Open the V5 prototype](https://claude.ai/artifact/2EJvb23YEfGHomz5iS9a9M)
 
 ## Patient intake
 
